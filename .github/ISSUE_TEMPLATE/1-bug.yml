@@ -1,0 +1,33 @@
+name: Bug
+description: Something crashes, looks broken or does not do what the documentation says
+body:
+  - type: textarea
+    id: happens
+    attributes:
+      label: What happens?
+      description: Say also what you expected. A picture or a short recording helps.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we see it?
+      description: The steps, one on each line. Start from a page or from a command.
+      placeholder: |
+        1. Open ...
+        2. Click ...
+    validations:
+      required: true
+  - type: textarea
+    id: versions
+    attributes:
+      label: Versions
+      description: The version or commit of the project, your system, and the browser if it runs in one.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Messages
+      description: From the browser console or the terminal. Take out passwords and keys.
+      render: text

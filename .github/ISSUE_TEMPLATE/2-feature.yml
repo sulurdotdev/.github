@@ -1,0 +1,24 @@
+name: Feature
+description: Suggest something new
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you want to do, and what stops you?
+      description: Describe the need before the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would solve it?
+  - type: textarea
+    id: now
+    attributes:
+      label: What do you do today instead?
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Your part
+      options:
+        - label: I would like to work on this
